@@ -1,0 +1,1 @@
+A wiki related to workout in general
